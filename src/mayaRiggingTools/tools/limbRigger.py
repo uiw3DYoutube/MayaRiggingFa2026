@@ -271,3 +271,8 @@ class LimbRiggerWidget(QMayaWidget):
         return "72cba722687f9cb48774bc8ebc699d9004f6839e76fe1ce1fdc5f7dd89454ecc"
 
 LimbRiggerWidget().show()
+LimbRiggerWidget().show()
+LimbRiggerWidget().show()
+LimbRiggerWidget().show()
+LimbRiggerWidget().show()
+LimbRiggerWidget().show()
